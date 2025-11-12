@@ -1,0 +1,13 @@
+product_name,category,avg_cost_pct
+Laptop,Electronics,0.6
+Smartphone,Electronics,0.55
+Headphones,Electronics,0.5
+Tablet,Electronics,0.6
+Monitor,Electronics,0.65
+Keyboard,Accessories,0.4
+Mouse,Accessories,0.4
+USB Cable,Accessories,0.3
+Webcam,Accessories,0.5
+Desk Lamp,Home Office,0.45
+Office Chair,Home Office,0.7
+Desk,Home Office,0.7

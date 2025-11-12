@@ -1,0 +1,501 @@
+customer_id,segment,region,city,registration_date
+CUST0001,Occasional,North,Hà Nội,2024-03-01
+CUST0002,Occasional,South,TP.HCM,2024-10-08
+CUST0003,Regular,Central,Nghệ An,2023-04-27
+CUST0004,Regular,North,Hà Nội,2023-12-25
+CUST0005,Regular,Central,Nghệ An,2024-04-11
+CUST0006,Regular,Central,Thanh Hóa,2024-02-06
+CUST0007,Occasional,East,Đà Nẵng,2024-01-17
+CUST0008,Regular,West,Kiên Giang,2023-07-30
+CUST0009,Premium,East,Đà Nẵng,2023-01-25
+CUST0010,Regular,East,Huế,2023-05-03
+CUST0011,Premium,West,Đồng Tháp,2023-04-07
+CUST0012,Regular,North,Thái Nguyên,2024-02-26
+CUST0013,Regular,Central,Thanh Hóa,2024-04-05
+CUST0014,Occasional,North,Hà Nội,2024-03-24
+CUST0015,Occasional,North,Hà Nội,2024-05-09
+CUST0016,Regular,East,Huế,2023-10-14
+CUST0017,Regular,South,Cần Thơ,2024-03-19
+CUST0018,Occasional,East,Quảng Nam,2024-09-23
+CUST0019,Regular,North,Thái Nguyên,2024-01-09
+CUST0020,Regular,South,TP.HCM,2023-08-27
+CUST0021,Occasional,Central,Nghệ An,2023-11-25
+CUST0022,Occasional,South,TP.HCM,2024-05-20
+CUST0023,Regular,East,Đà Nẵng,2024-01-26
+CUST0024,Occasional,East,Đà Nẵng,2024-05-17
+CUST0025,Regular,West,An Giang,2023-08-15
+CUST0026,Regular,Central,Hà Tĩnh,2024-02-04
+CUST0027,Regular,West,Đồng Tháp,2023-08-01
+CUST0028,Regular,South,Vũng Tàu,2024-05-01
+CUST0029,Regular,North,Hà Nội,2023-07-01
+CUST0030,Premium,West,Đồng Tháp,2023-04-08
+CUST0031,Regular,Central,Thanh Hóa,2024-01-19
+CUST0032,Occasional,North,Thái Nguyên,2024-10-11
+CUST0033,Occasional,Central,Thanh Hóa,2024-04-19
+CUST0034,Regular,North,Hải Phòng,2023-11-29
+CUST0035,Occasional,North,Thái Nguyên,2024-03-10
+CUST0036,Regular,Central,Nghệ An,2023-06-04
+CUST0037,Regular,East,Quảng Nam,2023-07-21
+CUST0038,Occasional,South,Cần Thơ,2024-07-30
+CUST0039,Regular,Central,Nghệ An,2023-12-17
+CUST0040,Occasional,North,Hà Nội,2024-04-02
+CUST0041,Regular,South,TP.HCM,2024-01-26
+CUST0042,Occasional,North,Hà Nội,2023-12-02
+CUST0043,Premium,Central,Nghệ An,2023-05-02
+CUST0044,Regular,Central,Nghệ An,2024-02-15
+CUST0045,Occasional,West,An Giang,2024-02-07
+CUST0046,Occasional,East,Huế,2024-09-24
+CUST0047,Occasional,East,Huế,2024-06-15
+CUST0048,Regular,North,Hà Nội,2023-10-01
+CUST0049,Regular,North,Thái Nguyên,2024-02-06
+CUST0050,Premium,South,TP.HCM,2023-06-11
+CUST0051,Premium,North,Hà Nội,2023-01-09
+CUST0052,Regular,East,Đà Nẵng,2023-08-31
+CUST0053,Regular,West,An Giang,2024-04-15
+CUST0054,Regular,Central,Hà Tĩnh,2023-12-09
+CUST0055,Premium,West,An Giang,2023-06-18
+CUST0056,Regular,West,Kiên Giang,2023-12-06
+CUST0057,Occasional,North,Thái Nguyên,2024-09-22
+CUST0058,Regular,North,Hà Nội,2023-10-01
+CUST0059,Regular,North,Hà Nội,2024-01-10
+CUST0060,Regular,West,An Giang,2023-08-31
+CUST0061,Occasional,West,An Giang,2023-12-05
+CUST0062,Premium,West,Đồng Tháp,2023-06-16
+CUST0063,Occasional,Central,Nghệ An,2024-02-26
+CUST0064,Regular,South,Cần Thơ,2023-07-29
+CUST0065,Regular,West,An Giang,2023-04-12
+CUST0066,Occasional,West,Kiên Giang,2024-06-16
+CUST0067,Occasional,East,Huế,2024-08-07
+CUST0068,Regular,West,An Giang,2023-07-31
+CUST0069,Occasional,North,Thái Nguyên,2023-11-28
+CUST0070,Premium,East,Đà Nẵng,2023-05-03
+CUST0071,Regular,Central,Hà Tĩnh,2023-12-27
+CUST0072,Premium,North,Hà Nội,2023-01-18
+CUST0073,Premium,South,Cần Thơ,2023-05-26
+CUST0074,Regular,South,Vũng Tàu,2024-02-22
+CUST0075,Occasional,North,Hải Phòng,2024-08-12
+CUST0076,Occasional,Central,Thanh Hóa,2024-02-09
+CUST0077,Regular,East,Đà Nẵng,2023-06-17
+CUST0078,Regular,East,Huế,2024-04-29
+CUST0079,Regular,North,Hà Nội,2024-01-24
+CUST0080,Regular,North,Hà Nội,2023-12-26
+CUST0081,Occasional,East,Đà Nẵng,2023-12-02
+CUST0082,Regular,South,Cần Thơ,2023-11-21
+CUST0083,Regular,Central,Hà Tĩnh,2024-03-10
+CUST0084,Occasional,Central,Nghệ An,2024-08-06
+CUST0085,Premium,East,Quảng Nam,2023-02-04
+CUST0086,Occasional,East,Đà Nẵng,2024-08-06
+CUST0087,Regular,South,Cần Thơ,2023-07-27
+CUST0088,Occasional,East,Đà Nẵng,2024-03-11
+CUST0089,Regular,Central,Thanh Hóa,2023-05-07
+CUST0090,Regular,North,Thái Nguyên,2023-08-30
+CUST0091,Regular,North,Hà Nội,2023-06-16
+CUST0092,Occasional,East,Đà Nẵng,2024-08-05
+CUST0093,Premium,West,Đồng Tháp,2023-01-20
+CUST0094,Premium,South,Vũng Tàu,2023-04-05
+CUST0095,Premium,Central,Hà Tĩnh,2023-02-02
+CUST0096,Regular,North,Hải Phòng,2023-05-01
+CUST0097,Occasional,East,Đà Nẵng,2024-10-03
+CUST0098,Occasional,North,Hải Phòng,2024-05-23
+CUST0099,Regular,Central,Hà Tĩnh,2023-08-10
+CUST0100,Occasional,South,TP.HCM,2023-11-09
+CUST0101,Occasional,South,Vũng Tàu,2024-05-25
+CUST0102,Regular,South,Cần Thơ,2024-04-04
+CUST0103,Occasional,North,Hải Phòng,2024-06-24
+CUST0104,Occasional,South,TP.HCM,2024-06-19
+CUST0105,Occasional,East,Huế,2024-02-21
+CUST0106,Occasional,South,TP.HCM,2024-05-19
+CUST0107,Occasional,East,Huế,2024-03-18
+CUST0108,Regular,East,Quảng Nam,2024-03-23
+CUST0109,Occasional,Central,Thanh Hóa,2023-12-26
+CUST0110,Regular,East,Đà Nẵng,2023-08-24
+CUST0111,Regular,North,Hà Nội,2023-10-04
+CUST0112,Regular,East,Huế,2023-12-28
+CUST0113,Occasional,North,Hải Phòng,2024-02-02
+CUST0114,Occasional,East,Đà Nẵng,2023-10-28
+CUST0115,Occasional,Central,Hà Tĩnh,2024-10-05
+CUST0116,Regular,South,Cần Thơ,2024-03-16
+CUST0117,Regular,East,Quảng Nam,2023-06-13
+CUST0118,Regular,East,Quảng Nam,2023-11-06
+CUST0119,Occasional,East,Huế,2024-08-06
+CUST0120,Regular,South,TP.HCM,2023-10-22
+CUST0121,Regular,South,Vũng Tàu,2023-11-04
+CUST0122,Regular,Central,Nghệ An,2023-07-27
+CUST0123,Regular,West,Đồng Tháp,2023-09-22
+CUST0124,Regular,West,Kiên Giang,2023-07-29
+CUST0125,Occasional,Central,Thanh Hóa,2024-01-22
+CUST0126,Regular,North,Hải Phòng,2024-02-29
+CUST0127,Premium,Central,Thanh Hóa,2023-07-12
+CUST0128,Regular,South,Vũng Tàu,2023-07-21
+CUST0129,Premium,South,TP.HCM,2023-05-02
+CUST0130,Regular,Central,Nghệ An,2024-02-27
+CUST0131,Occasional,Central,Nghệ An,2024-05-11
+CUST0132,Regular,West,Kiên Giang,2024-03-11
+CUST0133,Occasional,North,Hà Nội,2024-02-17
+CUST0134,Regular,South,Vũng Tàu,2023-05-06
+CUST0135,Occasional,Central,Nghệ An,2023-12-29
+CUST0136,Occasional,West,An Giang,2024-10-03
+CUST0137,Regular,Central,Hà Tĩnh,2024-05-01
+CUST0138,Occasional,West,Đồng Tháp,2024-07-12
+CUST0139,Regular,West,Đồng Tháp,2023-07-01
+CUST0140,Regular,West,Kiên Giang,2023-08-15
+CUST0141,Regular,East,Quảng Nam,2023-08-11
+CUST0142,Premium,East,Huế,2023-03-15
+CUST0143,Regular,South,Cần Thơ,2024-01-12
+CUST0144,Regular,North,Hà Nội,2023-10-24
+CUST0145,Regular,South,Vũng Tàu,2023-11-09
+CUST0146,Regular,West,Kiên Giang,2023-11-09
+CUST0147,Occasional,North,Hà Nội,2024-05-14
+CUST0148,Premium,Central,Hà Tĩnh,2023-07-15
+CUST0149,Regular,Central,Thanh Hóa,2023-10-08
+CUST0150,Occasional,East,Huế,2024-05-29
+CUST0151,Occasional,Central,Hà Tĩnh,2024-08-31
+CUST0152,Regular,South,Cần Thơ,2023-11-20
+CUST0153,Regular,West,An Giang,2024-03-18
+CUST0154,Regular,West,Đồng Tháp,2023-12-06
+CUST0155,Regular,South,Vũng Tàu,2023-10-29
+CUST0156,Occasional,Central,Hà Tĩnh,2023-12-09
+CUST0157,Occasional,West,An Giang,2024-01-29
+CUST0158,Regular,North,Hải Phòng,2023-07-28
+CUST0159,Regular,West,Kiên Giang,2023-10-22
+CUST0160,Regular,East,Huế,2023-05-22
+CUST0161,Occasional,West,An Giang,2023-11-23
+CUST0162,Occasional,East,Đà Nẵng,2024-09-25
+CUST0163,Occasional,North,Hà Nội,2024-02-07
+CUST0164,Regular,North,Thái Nguyên,2023-06-14
+CUST0165,Premium,West,Đồng Tháp,2023-02-25
+CUST0166,Regular,West,Đồng Tháp,2023-10-16
+CUST0167,Regular,South,Vũng Tàu,2024-04-27
+CUST0168,Occasional,North,Hà Nội,2023-12-22
+CUST0169,Occasional,Central,Nghệ An,2024-08-17
+CUST0170,Occasional,West,Kiên Giang,2024-02-06
+CUST0171,Occasional,North,Thái Nguyên,2024-09-13
+CUST0172,Occasional,South,TP.HCM,2024-03-30
+CUST0173,Occasional,Central,Nghệ An,2024-08-12
+CUST0174,Regular,North,Hải Phòng,2024-03-14
+CUST0175,Regular,East,Đà Nẵng,2023-10-02
+CUST0176,Occasional,North,Hải Phòng,2023-12-21
+CUST0177,Regular,West,Kiên Giang,2023-12-02
+CUST0178,Regular,South,Cần Thơ,2024-01-03
+CUST0179,Occasional,East,Quảng Nam,2024-07-29
+CUST0180,Regular,West,Kiên Giang,2024-04-19
+CUST0181,Regular,Central,Thanh Hóa,2023-08-14
+CUST0182,Occasional,North,Hải Phòng,2024-02-29
+CUST0183,Regular,West,Đồng Tháp,2023-10-22
+CUST0184,Regular,East,Đà Nẵng,2023-09-24
+CUST0185,Regular,South,Cần Thơ,2023-08-21
+CUST0186,Occasional,East,Huế,2024-03-17
+CUST0187,Regular,Central,Nghệ An,2023-07-17
+CUST0188,Occasional,North,Hà Nội,2024-07-04
+CUST0189,Occasional,Central,Nghệ An,2024-09-22
+CUST0190,Occasional,West,Kiên Giang,2023-12-14
+CUST0191,Regular,East,Đà Nẵng,2023-08-13
+CUST0192,Regular,East,Quảng Nam,2023-12-09
+CUST0193,Regular,Central,Hà Tĩnh,2024-04-26
+CUST0194,Regular,Central,Thanh Hóa,2023-11-29
+CUST0195,Regular,East,Huế,2023-06-11
+CUST0196,Premium,South,Cần Thơ,2023-05-18
+CUST0197,Regular,South,TP.HCM,2023-12-14
+CUST0198,Regular,East,Quảng Nam,2024-05-04
+CUST0199,Regular,Central,Hà Tĩnh,2023-06-01
+CUST0200,Regular,South,Cần Thơ,2023-07-11
+CUST0201,Occasional,East,Đà Nẵng,2023-12-31
+CUST0202,Occasional,East,Đà Nẵng,2024-08-06
+CUST0203,Occasional,East,Quảng Nam,2024-09-18
+CUST0204,Occasional,West,An Giang,2024-08-16
+CUST0205,Regular,East,Huế,2023-10-02
+CUST0206,Regular,South,TP.HCM,2023-12-11
+CUST0207,Regular,North,Hà Nội,2023-05-18
+CUST0208,Occasional,Central,Hà Tĩnh,2024-01-13
+CUST0209,Occasional,South,Vũng Tàu,2023-12-10
+CUST0210,Regular,South,TP.HCM,2023-11-10
+CUST0211,Occasional,Central,Hà Tĩnh,2024-02-20
+CUST0212,Regular,Central,Thanh Hóa,2023-11-23
+CUST0213,Occasional,East,Quảng Nam,2024-04-01
+CUST0214,Premium,Central,Hà Tĩnh,2023-07-09
+CUST0215,Regular,North,Hà Nội,2023-08-24
+CUST0216,Regular,North,Hà Nội,2024-01-18
+CUST0217,Premium,North,Hà Nội,2023-04-26
+CUST0218,Regular,Central,Thanh Hóa,2023-08-07
+CUST0219,Regular,East,Quảng Nam,2023-11-29
+CUST0220,Regular,North,Thái Nguyên,2023-08-24
+CUST0221,Occasional,Central,Hà Tĩnh,2024-02-06
+CUST0222,Regular,West,An Giang,2024-03-07
+CUST0223,Occasional,South,Cần Thơ,2023-12-03
+CUST0224,Occasional,North,Hà Nội,2024-08-27
+CUST0225,Regular,Central,Thanh Hóa,2023-12-06
+CUST0226,Regular,East,Quảng Nam,2023-08-28
+CUST0227,Regular,Central,Hà Tĩnh,2023-05-22
+CUST0228,Occasional,Central,Nghệ An,2024-04-10
+CUST0229,Premium,Central,Thanh Hóa,2023-02-28
+CUST0230,Occasional,Central,Hà Tĩnh,2024-10-06
+CUST0231,Premium,East,Quảng Nam,2023-07-13
+CUST0232,Regular,South,Cần Thơ,2023-11-23
+CUST0233,Occasional,East,Đà Nẵng,2024-06-07
+CUST0234,Regular,West,An Giang,2023-11-06
+CUST0235,Occasional,East,Huế,2024-01-18
+CUST0236,Occasional,East,Huế,2024-03-23
+CUST0237,Premium,West,Đồng Tháp,2023-01-23
+CUST0238,Regular,East,Huế,2024-05-10
+CUST0239,Occasional,West,Đồng Tháp,2023-10-28
+CUST0240,Regular,Central,Thanh Hóa,2023-07-16
+CUST0241,Regular,Central,Thanh Hóa,2023-12-22
+CUST0242,Regular,West,An Giang,2024-01-17
+CUST0243,Regular,South,Cần Thơ,2024-04-02
+CUST0244,Premium,West,An Giang,2023-06-11
+CUST0245,Occasional,Central,Nghệ An,2024-04-04
+CUST0246,Regular,Central,Nghệ An,2023-05-28
+CUST0247,Regular,South,TP.HCM,2023-06-10
+CUST0248,Occasional,South,Cần Thơ,2024-03-25
+CUST0249,Regular,Central,Hà Tĩnh,2023-12-14
+CUST0250,Regular,West,An Giang,2023-06-24
+CUST0251,Occasional,West,An Giang,2024-07-14
+CUST0252,Regular,South,TP.HCM,2023-11-09
+CUST0253,Regular,East,Quảng Nam,2023-04-12
+CUST0254,Regular,East,Quảng Nam,2024-02-05
+CUST0255,Regular,Central,Hà Tĩnh,2023-06-26
+CUST0256,Regular,West,Đồng Tháp,2023-09-28
+CUST0257,Regular,Central,Hà Tĩnh,2023-09-22
+CUST0258,Regular,South,Vũng Tàu,2023-10-24
+CUST0259,Premium,South,Cần Thơ,2023-07-10
+CUST0260,Occasional,West,Đồng Tháp,2024-05-10
+CUST0261,Occasional,West,Đồng Tháp,2024-09-25
+CUST0262,Occasional,South,Cần Thơ,2023-12-31
+CUST0263,Regular,Central,Hà Tĩnh,2023-06-01
+CUST0264,Regular,West,An Giang,2023-11-30
+CUST0265,Premium,North,Thái Nguyên,2023-06-17
+CUST0266,Regular,South,TP.HCM,2023-08-24
+CUST0267,Occasional,East,Quảng Nam,2024-09-24
+CUST0268,Occasional,North,Hải Phòng,2024-07-27
+CUST0269,Regular,West,Kiên Giang,2024-05-03
+CUST0270,Premium,West,Đồng Tháp,2023-01-18
+CUST0271,Occasional,South,Vũng Tàu,2024-03-23
+CUST0272,Premium,South,Vũng Tàu,2023-01-26
+CUST0273,Regular,North,Hải Phòng,2023-09-11
+CUST0274,Regular,North,Hà Nội,2023-05-09
+CUST0275,Regular,East,Huế,2023-06-24
+CUST0276,Regular,South,Vũng Tàu,2024-03-25
+CUST0277,Regular,South,TP.HCM,2024-02-17
+CUST0278,Occasional,West,Đồng Tháp,2024-07-08
+CUST0279,Regular,Central,Nghệ An,2024-03-02
+CUST0280,Regular,East,Huế,2023-04-15
+CUST0281,Occasional,West,Kiên Giang,2024-01-16
+CUST0282,Occasional,North,Hải Phòng,2024-08-23
+CUST0283,Occasional,East,Quảng Nam,2024-03-04
+CUST0284,Regular,West,Kiên Giang,2023-10-24
+CUST0285,Regular,West,An Giang,2024-01-28
+CUST0286,Regular,East,Quảng Nam,2024-04-03
+CUST0287,Occasional,East,Đà Nẵng,2024-09-29
+CUST0288,Premium,West,Kiên Giang,2023-06-25
+CUST0289,Occasional,North,Thái Nguyên,2024-03-22
+CUST0290,Occasional,South,Vũng Tàu,2024-02-17
+CUST0291,Regular,South,Vũng Tàu,2024-05-01
+CUST0292,Premium,South,Vũng Tàu,2023-06-10
+CUST0293,Occasional,North,Hải Phòng,2023-11-14
+CUST0294,Occasional,Central,Thanh Hóa,2023-12-13
+CUST0295,Occasional,East,Huế,2024-01-25
+CUST0296,Occasional,South,TP.HCM,2024-05-02
+CUST0297,Occasional,Central,Hà Tĩnh,2024-01-20
+CUST0298,Occasional,East,Huế,2024-03-27
+CUST0299,Regular,East,Đà Nẵng,2023-05-19
+CUST0300,Occasional,South,TP.HCM,2024-10-07
+CUST0301,Regular,West,Đồng Tháp,2023-10-30
+CUST0302,Regular,North,Hải Phòng,2023-11-29
+CUST0303,Occasional,East,Quảng Nam,2024-03-10
+CUST0304,Occasional,Central,Thanh Hóa,2024-05-05
+CUST0305,Regular,North,Thái Nguyên,2023-04-23
+CUST0306,Regular,Central,Hà Tĩnh,2024-02-17
+CUST0307,Premium,South,Vũng Tàu,2023-04-29
+CUST0308,Regular,East,Quảng Nam,2023-06-21
+CUST0309,Regular,North,Hà Nội,2023-12-19
+CUST0310,Regular,North,Hà Nội,2024-01-11
+CUST0311,Regular,South,Cần Thơ,2024-03-19
+CUST0312,Regular,Central,Thanh Hóa,2024-04-17
+CUST0313,Occasional,South,Cần Thơ,2024-07-04
+CUST0314,Occasional,Central,Thanh Hóa,2024-03-19
+CUST0315,Regular,North,Thái Nguyên,2023-11-24
+CUST0316,Occasional,West,An Giang,2023-12-17
+CUST0317,Occasional,East,Quảng Nam,2024-09-22
+CUST0318,Regular,East,Đà Nẵng,2023-07-17
+CUST0319,Premium,North,Hải Phòng,2023-02-24
+CUST0320,Premium,Central,Nghệ An,2023-03-27
+CUST0321,Occasional,South,TP.HCM,2024-02-10
+CUST0322,Regular,North,Thái Nguyên,2023-07-30
+CUST0323,Occasional,South,Cần Thơ,2024-08-28
+CUST0324,Occasional,North,Hải Phòng,2024-01-10
+CUST0325,Regular,South,Vũng Tàu,2023-07-09
+CUST0326,Occasional,North,Thái Nguyên,2024-01-03
+CUST0327,Occasional,North,Hải Phòng,2024-02-26
+CUST0328,Premium,Central,Thanh Hóa,2023-03-09
+CUST0329,Occasional,North,Hà Nội,2024-07-23
+CUST0330,Premium,North,Thái Nguyên,2023-04-25
+CUST0331,Regular,East,Quảng Nam,2023-11-28
+CUST0332,Occasional,Central,Nghệ An,2023-11-19
+CUST0333,Regular,Central,Thanh Hóa,2023-04-26
+CUST0334,Occasional,North,Hải Phòng,2024-06-02
+CUST0335,Occasional,North,Hải Phòng,2024-06-11
+CUST0336,Regular,North,Hà Nội,2023-06-25
+CUST0337,Regular,North,Hà Nội,2024-02-29
+CUST0338,Occasional,Central,Hà Tĩnh,2024-05-10
+CUST0339,Regular,Central,Hà Tĩnh,2023-12-25
+CUST0340,Premium,Central,Thanh Hóa,2023-06-29
+CUST0341,Occasional,North,Thái Nguyên,2024-08-05
+CUST0342,Regular,South,Cần Thơ,2023-08-05
+CUST0343,Occasional,West,Kiên Giang,2024-05-19
+CUST0344,Premium,West,Đồng Tháp,2023-04-20
+CUST0345,Regular,East,Quảng Nam,2023-06-28
+CUST0346,Premium,West,An Giang,2023-01-22
+CUST0347,Premium,North,Hải Phòng,2023-07-09
+CUST0348,Regular,East,Đà Nẵng,2024-02-05
+CUST0349,Regular,Central,Hà Tĩnh,2023-06-12
+CUST0350,Occasional,West,Kiên Giang,2024-05-31
+CUST0351,Regular,North,Hải Phòng,2023-10-08
+CUST0352,Regular,North,Thái Nguyên,2023-06-29
+CUST0353,Occasional,West,An Giang,2024-04-24
+CUST0354,Premium,Central,Thanh Hóa,2023-03-13
+CUST0355,Occasional,Central,Nghệ An,2024-08-10
+CUST0356,Occasional,Central,Hà Tĩnh,2024-08-08
+CUST0357,Occasional,North,Thái Nguyên,2024-03-12
+CUST0358,Regular,North,Hà Nội,2024-05-05
+CUST0359,Regular,East,Huế,2023-07-12
+CUST0360,Occasional,South,Vũng Tàu,2023-12-02
+CUST0361,Regular,South,Vũng Tàu,2023-04-26
+CUST0362,Regular,North,Thái Nguyên,2023-10-20
+CUST0363,Regular,West,Kiên Giang,2023-10-17
+CUST0364,Regular,East,Quảng Nam,2024-01-26
+CUST0365,Occasional,Central,Nghệ An,2024-01-15
+CUST0366,Premium,South,Vũng Tàu,2023-01-21
+CUST0367,Occasional,East,Huế,2024-07-02
+CUST0368,Regular,Central,Thanh Hóa,2023-07-30
+CUST0369,Regular,Central,Nghệ An,2023-06-06
+CUST0370,Occasional,East,Quảng Nam,2024-07-03
+CUST0371,Regular,Central,Hà Tĩnh,2023-08-01
+CUST0372,Premium,West,Đồng Tháp,2023-02-22
+CUST0373,Occasional,East,Đà Nẵng,2024-03-06
+CUST0374,Premium,East,Huế,2023-05-08
+CUST0375,Premium,West,An Giang,2023-05-17
+CUST0376,Regular,South,Vũng Tàu,2024-03-18
+CUST0377,Regular,East,Đà Nẵng,2024-04-24
+CUST0378,Premium,North,Hải Phòng,2023-01-20
+CUST0379,Regular,East,Quảng Nam,2023-11-04
+CUST0380,Premium,West,Kiên Giang,2023-01-06
+CUST0381,Occasional,East,Đà Nẵng,2024-09-08
+CUST0382,Occasional,West,Đồng Tháp,2023-12-12
+CUST0383,Regular,West,An Giang,2024-02-06
+CUST0384,Premium,West,Đồng Tháp,2023-03-21
+CUST0385,Regular,East,Đà Nẵng,2023-07-06
+CUST0386,Regular,North,Thái Nguyên,2024-01-07
+CUST0387,Occasional,Central,Nghệ An,2024-04-23
+CUST0388,Occasional,East,Quảng Nam,2024-09-22
+CUST0389,Premium,South,TP.HCM,2023-03-07
+CUST0390,Regular,South,TP.HCM,2024-05-04
+CUST0391,Occasional,North,Hà Nội,2024-09-13
+CUST0392,Occasional,West,Kiên Giang,2024-08-19
+CUST0393,Occasional,West,Đồng Tháp,2024-08-12
+CUST0394,Occasional,Central,Thanh Hóa,2024-09-13
+CUST0395,Regular,East,Đà Nẵng,2023-12-07
+CUST0396,Regular,West,Đồng Tháp,2023-08-29
+CUST0397,Regular,Central,Nghệ An,2023-05-18
+CUST0398,Regular,East,Huế,2023-05-10
+CUST0399,Premium,East,Huế,2023-01-24
+CUST0400,Regular,Central,Hà Tĩnh,2023-12-03
+CUST0401,Occasional,Central,Hà Tĩnh,2023-11-18
+CUST0402,Occasional,West,Đồng Tháp,2024-04-09
+CUST0403,Regular,Central,Thanh Hóa,2023-05-12
+CUST0404,Occasional,West,An Giang,2024-04-20
+CUST0405,Regular,North,Thái Nguyên,2023-05-01
+CUST0406,Regular,South,Vũng Tàu,2023-11-21
+CUST0407,Regular,Central,Hà Tĩnh,2023-10-14
+CUST0408,Regular,East,Huế,2024-05-11
+CUST0409,Regular,East,Quảng Nam,2024-02-28
+CUST0410,Regular,East,Đà Nẵng,2024-01-21
+CUST0411,Regular,West,Kiên Giang,2024-03-12
+CUST0412,Regular,Central,Nghệ An,2024-02-03
+CUST0413,Regular,South,Cần Thơ,2024-03-11
+CUST0414,Regular,West,An Giang,2023-05-24
+CUST0415,Regular,East,Quảng Nam,2023-09-26
+CUST0416,Occasional,South,Vũng Tàu,2024-10-12
+CUST0417,Regular,Central,Nghệ An,2023-11-13
+CUST0418,Premium,Central,Thanh Hóa,2023-03-21
+CUST0419,Regular,South,TP.HCM,2024-05-07
+CUST0420,Regular,West,An Giang,2023-06-20
+CUST0421,Regular,South,TP.HCM,2023-06-01
+CUST0422,Occasional,Central,Hà Tĩnh,2024-07-23
+CUST0423,Regular,North,Thái Nguyên,2024-05-07
+CUST0424,Regular,Central,Nghệ An,2023-06-28
+CUST0425,Occasional,South,TP.HCM,2024-09-11
+CUST0426,Regular,South,Vũng Tàu,2023-11-07
+CUST0427,Occasional,East,Quảng Nam,2024-06-11
+CUST0428,Occasional,Central,Thanh Hóa,2024-06-13
+CUST0429,Regular,South,Vũng Tàu,2023-12-07
+CUST0430,Occasional,South,Cần Thơ,2024-08-15
+CUST0431,Occasional,West,Kiên Giang,2024-05-10
+CUST0432,Regular,Central,Hà Tĩnh,2023-07-02
+CUST0433,Premium,South,Vũng Tàu,2023-03-06
+CUST0434,Regular,North,Thái Nguyên,2023-10-18
+CUST0435,Occasional,Central,Nghệ An,2024-07-18
+CUST0436,Premium,North,Hải Phòng,2023-02-11
+CUST0437,Occasional,East,Huế,2024-01-11
+CUST0438,Occasional,West,An Giang,2024-02-18
+CUST0439,Occasional,West,Kiên Giang,2024-05-27
+CUST0440,Regular,North,Hải Phòng,2023-08-09
+CUST0441,Regular,West,An Giang,2023-04-25
+CUST0442,Occasional,East,Đà Nẵng,2024-09-24
+CUST0443,Premium,East,Đà Nẵng,2023-03-15
+CUST0444,Occasional,West,Đồng Tháp,2024-06-24
+CUST0445,Premium,West,Đồng Tháp,2023-01-21
+CUST0446,Regular,North,Hải Phòng,2023-06-26
+CUST0447,Regular,Central,Hà Tĩnh,2023-11-13
+CUST0448,Regular,North,Hải Phòng,2023-06-12
+CUST0449,Regular,North,Hà Nội,2024-02-23
+CUST0450,Premium,West,An Giang,2023-05-08
+CUST0451,Premium,Central,Hà Tĩnh,2023-05-12
+CUST0452,Occasional,Central,Nghệ An,2024-03-25
+CUST0453,Regular,West,An Giang,2023-08-12
+CUST0454,Regular,Central,Thanh Hóa,2024-03-18
+CUST0455,Occasional,North,Thái Nguyên,2023-12-01
+CUST0456,Regular,Central,Hà Tĩnh,2023-12-26
+CUST0457,Regular,Central,Nghệ An,2023-12-07
+CUST0458,Regular,North,Thái Nguyên,2023-10-19
+CUST0459,Premium,East,Quảng Nam,2023-01-18
+CUST0460,Occasional,East,Đà Nẵng,2024-09-13
+CUST0461,Occasional,North,Thái Nguyên,2024-04-15
+CUST0462,Regular,South,TP.HCM,2023-10-01
+CUST0463,Regular,South,Vũng Tàu,2024-04-01
+CUST0464,Regular,West,Đồng Tháp,2023-06-19
+CUST0465,Occasional,North,Thái Nguyên,2024-06-18
+CUST0466,Regular,North,Hải Phòng,2023-07-22
+CUST0467,Occasional,North,Hải Phòng,2024-07-17
+CUST0468,Regular,West,Đồng Tháp,2023-04-29
+CUST0469,Regular,South,Cần Thơ,2024-05-14
+CUST0470,Regular,North,Thái Nguyên,2023-06-13
+CUST0471,Occasional,East,Huế,2024-06-09
+CUST0472,Occasional,West,Kiên Giang,2024-07-08
+CUST0473,Occasional,West,Kiên Giang,2024-07-19
+CUST0474,Occasional,East,Đà Nẵng,2023-12-07
+CUST0475,Occasional,West,Đồng Tháp,2024-01-28
+CUST0476,Regular,Central,Thanh Hóa,2023-05-21
+CUST0477,Regular,East,Quảng Nam,2023-11-25
+CUST0478,Regular,Central,Hà Tĩnh,2024-03-29
+CUST0479,Regular,West,Kiên Giang,2024-04-17
+CUST0480,Occasional,East,Quảng Nam,2024-03-16
+CUST0481,Occasional,North,Hà Nội,2024-05-22
+CUST0482,Occasional,East,Quảng Nam,2024-10-09
+CUST0483,Premium,South,TP.HCM,2023-06-05
+CUST0484,Premium,West,An Giang,2023-03-02
+CUST0485,Regular,East,Huế,2024-01-26
+CUST0486,Regular,North,Thái Nguyên,2023-11-27
+CUST0487,Regular,East,Huế,2023-05-20
+CUST0488,Regular,Central,Nghệ An,2023-10-31
+CUST0489,Regular,East,Quảng Nam,2023-06-08
+CUST0490,Regular,North,Thái Nguyên,2024-01-01
+CUST0491,Premium,West,Đồng Tháp,2023-07-18
+CUST0492,Regular,East,Quảng Nam,2024-02-18
+CUST0493,Occasional,East,Quảng Nam,2024-07-05
+CUST0494,Premium,South,TP.HCM,2023-01-19
+CUST0495,Occasional,West,An Giang,2024-06-11
+CUST0496,Occasional,North,Thái Nguyên,2024-04-08
+CUST0497,Premium,East,Quảng Nam,2023-05-19
+CUST0498,Occasional,East,Huế,2024-09-18
+CUST0499,Regular,South,Cần Thơ,2023-06-12
+CUST0500,Regular,South,TP.HCM,2023-12-19
